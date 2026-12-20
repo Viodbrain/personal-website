@@ -1,4 +1,5 @@
 import tumbleweedLogo from '../assets/images/tumbleweed-logo.png'
+import capyHourLogo from '../assets/images/capygit -logo.png'
 import { useState } from 'react'
 import ProjectCard from './ProjectCard.jsx'
 import './Projects.css'
@@ -27,6 +28,17 @@ const projects = [
     tags: ['React', 'JavaScript'],
     icon: 'M7 7l-5 5 5 5M17 7l5 5-5 5M14 4l-4 16',
   },
+  {
+    repo: 'Capy-Hour-Cafe-Style-Guide',
+    title: 'Capy Hour Cafe Style Guide',
+    description: 'A Style guide made for Capy Hour Cafe, located in Coer d\'Alene, Idaho. This style guide was made to help the Capy Hour Cafe team maintain a consistent brand identity across all platforms.',
+    details: 'The Style guide coverns Brading, typography, color palette, and other design elements. It also includes guidelines for creating new materials and maintaining a cohesive visual identity.',
+    tags: ['Technical Editing', 'Branding', 'Visual Design'],
+    logo: capyHourLogo,
+    links: [
+      { label: 'Capy Hour Cafe Style Guide', url: 'capyhourstyle.live' },
+    ],
+  }
 ]
 
 const filters = ['All', ...new Set(projects.flatMap(project => project.tags))]
