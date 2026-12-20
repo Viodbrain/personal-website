@@ -1,0 +1,31 @@
+.site-header {
+  width: 100%;
+  background-color: #fafafa;
+  border-bottom: 1px solid #e5e4e7;
+}
+
+.site-header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 5%;
+  max-width: 1200px;
+  padding: 24px 20px;
+}
+
+.site-header nav > a {
+  font-size: larger;
+  font-weight: 700;
+}
+
+.site-header nav ul {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.site-header nav ul a:hover,
+.site-header nav ul a:focus-visible {
+  color: #000;
+  font-size: large;
+}
