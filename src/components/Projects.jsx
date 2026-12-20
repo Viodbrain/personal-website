@@ -1,3 +1,4 @@
+import tumbleweedLogo from '../assets/images/tumbleweed-logo.png'
 import { useState } from 'react'
 import ProjectCard from './ProjectCard.jsx'
 import './Projects.css'
@@ -5,19 +6,18 @@ import './Projects.css'
 const projects = [
   {
     repo: 'tumbleweed',
-    details: 'A caller or texter can share a ZIP code and explain how far they can travel. Tumbleweed lists nearby options with hours, addresses, and phone numbers. It also answers questions about SNAP and WIC in plain language.',
     title: 'Tumbleweed',
-    description: 'Find nearby food banks, community meals, and assistance programs by text or phone, even without internet access.',
-    tags: ['Python'],
-    icon: 'M21 11a9 9 0 0 1-13 8l-5 2 1.5-5A9 9 0 1 1 21 11ZM8 10h8M8 14h5',
-  },
-  {
-    repo: 'tumbleweed-submissions',
-    details: 'Community members can submit a location or event through a public form. Staff sign in to a separate dashboard to check pending entries, correct information, and decide which resources to publish. MongoDB stores the resource records.',
-    title: 'Tumbleweed Submissions',
-    description: 'A review dashboard where staff can edit, approve, or reject community resources before they appear in Tumbleweed.',
+    description: 'Find nearby food banks and community meals by phone or text, or share a local resource through the website.',
+    details: 'Callers and texters can share a ZIP code and travel limits to get addresses, hours, and phone numbers. Community members can submit locations and events online. Staff review each submission before it appears in the directory.',
     tags: ['Python', 'MongoDB'],
-    icon: 'M9 5H5v16h14V5h-4M9 3h6v4H9zM8 14l3 3 5-6',
+    logo: tumbleweedLogo,
+    links: [
+      { label: 'Tumbleweed home', url: 'https://tumbleweed.health' },
+      { label: 'Resource directory', url: 'https://directory.tumbleweed.health' },
+      { label: 'Staff portal', url: 'https://maintain.tumbleweed.health' },
+      { label: 'Tumbleweed on GitHub', url: 'https://github.com/Viodbrain/tumbleweed' },
+      { label: 'Submissions on GitHub', url: 'https://github.com/Viodbrain/tumbleweed-submissions' },
+    ],
   },
   {
     repo: 'personal-website',

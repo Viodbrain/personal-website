@@ -2,14 +2,18 @@ import { useRef } from 'react'
 
 export default function ProjectCard({ project }) {
   const dialog = useRef(null)
-  const { repo, title, description, tags, icon, details } = project
+  const { repo, title, description, tags, icon, logo, details, links } = project
 
   const summary = (
     <>
-      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-        strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
-        <path d={icon} />
-      </svg>
+      {logo ? (
+        <span aria-hidden="true" className="project-logo" style={{ maskImage: `url(${logo})` }} />
+      ) : (
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+          strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">
+          <path d={icon} />
+        </svg>
+      )}
       <h3>{title}</h3>
       <p>{description}</p>
       <ul aria-label="Technologies">
@@ -42,7 +46,15 @@ export default function ProjectCard({ project }) {
           {summary}
           <h4>How it works</h4>
           <p>{details}</p>
-          {sourceLink}
+          {links ? (
+            <div className="project-links">
+              {links.map(({ label, url }) => (
+                <a key={url} href={url}>
+                  {label} <span aria-hidden="true">↗</span>
+                </a>
+              ))}
+            </div>
+          ) : sourceLink}
         </div>
       </dialog>
     </article>
