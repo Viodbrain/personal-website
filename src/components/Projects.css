@@ -46,6 +46,9 @@
   gap: 24px;
 }
 
+.project-card { position: relative; }
+
+.project-details,
 .project-card {
   background: white;
   border: 1px solid #e5e4e7;
@@ -92,4 +95,79 @@
 
 .project-card a:hover {
   text-decoration: underline;
+}
+
+.project-actions {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  font-size: 0.9rem;
+}
+
+.project-card button {
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  font: inherit;
+  font-weight: 600;
+}
+
+.project-actions button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 16px;
+}
+
+.project-actions button:is(:hover, :focus-visible)::after {
+  box-shadow: 0 0 0 2px var(--purple);
+}
+
+.project-actions a {
+  position: relative;
+  z-index: 1;
+}
+
+html:has(.project-card dialog[open]) {
+  overflow: hidden;
+}
+
+.project-card dialog {
+  margin: auto;
+  border: none;
+  border-radius: 20px;
+  width: min(640px, 92vw);
+  max-height: 90dvh;
+  color: inherit;
+}
+
+.project-card dialog::backdrop {
+  background: rgb(24 16 40 / 55%);
+}
+
+.project-details {
+  padding: clamp(24px, 5vw, 44px);
+}
+
+.project-details h3 {
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  line-height: 1.15;
+}
+
+.project-details h4 {
+  width: 100%;
+  border-top: 1px solid #e5e4e7;
+  padding-top: 20px;
+}
+
+.project-details .project-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 44px;
+  height: 44px;
+  font-size: 1.6rem;
+  background: #f4f4f5;
+  border-radius: 50%;
 }

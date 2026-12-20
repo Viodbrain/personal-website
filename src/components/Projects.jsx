@@ -5,6 +5,7 @@ import './Projects.css'
 const projects = [
   {
     repo: 'tumbleweed',
+    details: 'A caller or texter can share a ZIP code and explain how far they can travel. Tumbleweed lists nearby options with hours, addresses, and phone numbers. It also answers questions about SNAP and WIC in plain language.',
     title: 'Tumbleweed',
     description: 'Find nearby food banks, community meals, and assistance programs by text or phone, even without internet access.',
     tags: ['Python'],
@@ -12,6 +13,7 @@ const projects = [
   },
   {
     repo: 'tumbleweed-submissions',
+    details: 'Community members can submit a location or event through a public form. Staff sign in to a separate dashboard to check pending entries, correct information, and decide which resources to publish. MongoDB stores the resource records.',
     title: 'Tumbleweed Submissions',
     description: 'A review dashboard where staff can edit, approve, or reject community resources before they appear in Tumbleweed.',
     tags: ['Python', 'MongoDB'],
@@ -19,6 +21,7 @@ const projects = [
   },
   {
     repo: 'personal-website',
+    details: 'Each project lives in a JavaScript object. React builds the filter buttons from the technology tags and renders a card for each match. Opening a native dialog keeps the filtered list in place, so visitors can pick up where they left off.',
     title: 'Personal Website',
     description: 'My portfolio and a place to learn React by building reusable components, responsive layouts, and project filters.',
     tags: ['React', 'JavaScript'],
