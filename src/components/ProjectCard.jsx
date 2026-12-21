@@ -2,12 +2,14 @@ import { useRef } from 'react'
 
 export default function ProjectCard({ project }) {
   const dialog = useRef(null)
-  const { repo, title, description, tags, icon, logo, details, links } = project
+  const { repo, title, description, tags, icon, logo, maskLogo, details, links } = project
 
   const summary = (
     <>
-      {logo ? (
-        <span aria-hidden="true" className="project-logo" style={{ maskImage: `url(${logo})` }} />
+      {logo && maskLogo ? (
+        <span aria-hidden="true" className="project-logo project-logo-mask" style={{ maskImage: `url(${logo})` }} />
+      ) : logo ? (
+        <img className="project-logo" src={logo} alt="" />
       ) : (
         <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor"
           strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round">

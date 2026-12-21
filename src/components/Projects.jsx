@@ -1,5 +1,5 @@
 import tumbleweedLogo from '../assets/images/tumbleweed-logo.png'
-import capyHourLogo from '../assets/images/capygit -logo.png'
+import capyHourLogo from '../assets/images/capy-logo.png'
 import { useState } from 'react'
 import ProjectCard from './ProjectCard.jsx'
 import './Projects.css'
@@ -12,6 +12,7 @@ const projects = [
     details: 'Callers and texters can share a ZIP code and travel limits to get addresses, hours, and phone numbers. Community members can submit locations and events online. Staff review each submission before it appears in the directory.',
     tags: ['Python', 'MongoDB'],
     logo: tumbleweedLogo,
+    maskLogo: true,
     links: [
       { label: 'Tumbleweed home', url: 'https://tumbleweed.health' },
       { label: 'Resource directory', url: 'https://directory.tumbleweed.health' },

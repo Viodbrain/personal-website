@@ -175,6 +175,11 @@ html:has(.project-card dialog[open]) {
 .project-logo {
   width: 48px;
   height: 48px;
+  object-fit: contain;
+}
+
+.project-logo-mask {
+  display: block;
   background: #365b45;
   mask: center / contain no-repeat;
 }
