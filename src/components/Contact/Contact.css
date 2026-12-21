@@ -1,0 +1,64 @@
+.contact {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 48px;
+  align-items: center;
+  margin: 0 5%;
+  padding: 64px 0 96px;
+  border-block: 1px solid var(--border);
+}
+
+.contact h2 {
+  font-size: 3rem;
+  letter-spacing: -1.5px;
+  margin-bottom: 24px;
+}
+
+.contact p {
+  max-width: 52ch;
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: var(--muted);
+}
+
+.contact address {
+  display: grid;
+  gap: 12px;
+  font-style: normal;
+}
+
+.contact a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  color: var(--accent);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.contact a svg {
+  flex-shrink: 0;
+  font-size: 1.375rem;
+}
+
+.contact a span {
+  margin-left: auto;
+}
+
+.contact a:hover,
+.contact a:focus-visible {
+  border-color: var(--accent);
+  background: var(--tint);
+}
+
+@media (max-width: 760px) {
+  .contact {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 48px 0;
+  }
+}

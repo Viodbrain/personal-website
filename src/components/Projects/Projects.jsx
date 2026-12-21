@@ -1,5 +1,5 @@
-import tumbleweedLogo from '../assets/images/tumbleweed-logo.png'
-import capyHourLogo from '../assets/images/capy-logo.png'
+import tumbleweedLogo from '../../assets/images/tumbleweed-logo.png'
+import capyHourLogo from '../../assets/images/capy-logo.png'
 import { useState } from 'react'
 import ProjectCard from './ProjectCard.jsx'
 import './Projects.css'

@@ -18,7 +18,7 @@
 .about-content p {
   font-size: 1.125rem;
   line-height: 1.8;
-  color: #525252;
+  color: var(--muted);
   max-width: 55ch;
 }
 
@@ -47,6 +47,6 @@
 
 .about-content a:hover,
 .about-content a:focus-visible {
-  color: #4b2e83;
+  color: var(--accent);
   text-decoration-color: currentColor;
 }

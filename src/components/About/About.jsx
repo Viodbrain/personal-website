@@ -1,5 +1,5 @@
 import './About.css'
-import profile from '../assets/images/colchuck_2.jpg'
+import profile from '../../assets/images/colchuck_2.jpg'
 export default function About() {
     return(
     <section id="about" className="about">

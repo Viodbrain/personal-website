@@ -1,0 +1,97 @@
+.site-header {
+  width: 100%;
+  background-color: var(--page);
+  border-bottom: 1px solid var(--border);
+}
+
+.site-header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 5%;
+  max-width: 100%;
+  padding: 24px 20px;
+}
+
+.site-header nav > a {
+  font-size: larger;
+  font-weight: 700;
+}
+
+.site-header nav ul {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.site-header nav ul a:hover,
+.site-header nav ul a:focus-visible {
+  color: var(--accent);
+}
+
+.site-header nav {
+  gap: 24px;
+}
+
+.site-header nav ul {
+  margin-left: auto;
+}
+
+.theme-toggle {
+  display: flex;
+  padding: 3px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 24px;
+}
+
+.theme-toggle label {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  color: var(--muted);
+  font-size: 18px;
+}
+
+.theme-toggle input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.theme-toggle label:hover {
+  background: var(--tint);
+}
+
+.theme-toggle label:has(:checked) {
+  background: var(--accent);
+  color: var(--surface);
+}
+
+.theme-toggle label:has(:focus-visible) {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (max-width: 760px) {
+  .site-header nav {
+    flex-wrap: wrap;
+    gap: 16px 8px;
+    padding: 16px 0;
+  }
+
+  .site-header nav > a {
+    flex: 1;
+  }
+
+  .site-header nav ul {
+    order: 1;
+    width: 100%;
+    justify-content: space-between;
+    gap: 8px;
+  }
+}
